@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.heroPaner{
+    background:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./imgs/desktop-wallpaper-summer-vacation-rays-sea-tranquility-sunlight-tropical-paradise-relax-vacation-beach-scenery-rest-breeze-sands-sky-sun-ocean-palms.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size:cover;
+    
+    width:100%;
+    height:700px;
+    margin-bottom: 50px;
+
+}
+
+
+
+h1.sec1{
+    color: whitesmoke;
+     text-align: center;
+    
+    
+  font-family: 'Dancing Script', cursive;
+  font-size:90px ;
+  border: 10px;
+  border-color:rgba(102, 133, 7, 0.3);
+  border-style:groove;
+  border-radius: 50px;
+  padding: 10px;
+   
+}
+
+
+
+p.sec1{
+
+    color:white;
+    text-align: center;
+    position:relative;
+    top:200px;
+    font-weight: 600;
+    font-size: large;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color:rgba(92, 124, 12, 0.3);
+    width:50%;
+    margin-left: auto;
+    margin-right: auto;
+   
+
+   
+}
+
+div.sec2-box{
+
+    text-align: center;
+    border: 5px solid #bddc20;
+    height: auto;
+    width:95%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+}
+
+.list1{
+    line-height: 85px;
+    font-size:large;
+    background-color:azure;
+    
+
+}
+dt{
+    font-family: 'Dancing Script', cursive;
+    
+    color: olive;
+    
+}
+dd{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#333333;
+
+}
+div.offer{
+    text-align: center;
+   
+    line-height: 45px;
+    color: #0077b6;
+    font-family: 'Poppins', sans-serif; 
+    margin-bottom:50px ;
+}
+
+
+.booking {
+    background-color:azure ;
+    padding: 20px;
+    margin-top: 20px;
+    border: 5px solid #9eb91a;
+    
+    height: auto;
+    width:95%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+}
+
+.booking h2 {
+    text-align: center;
+    font-size: 1.5em;
+   font-family: 'Dancing Script', cursive;
+    color: olive;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.booking form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.booking label {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 0.9em;
+}
+
+.booking input,
+.booking select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+.booking button {
+    width: 100%;
+    padding: 10px;
+    background-color: #9eb91a;
+    color: white;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+
+
+
+footer{
+    color: white;
+    text-align: center;
+    background-color:#9eb91a;
+    font-size: small;
+    font-family: 'Open Sans', sans-serif;
+    padding: 10px;
+}
+
+
+
+
+
